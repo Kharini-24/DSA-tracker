@@ -1,0 +1,91 @@
+/* index.css */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: rgb(234, 224, 224);
+  color: white;
+    
+    background-attachment: fixed;
+    color: white;
+  
+  
+}
+
+* {
+  box-sizing: border-box;
+}
+.home-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  min-width: 50;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2); /* soft gradient background */
+  padding: 50px 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Home Page Headings */
+.home-page h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.home-page h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.home-page p {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #444;
+}
+
+.stylish-button {
+  background: linear-gradient(135deg, #6a11cb, #2575fc); /* Gradient background */
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 50px; /* Rounded pill shape */
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.stylish-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: skewX(-20deg);
+  transition: all 0.5s ease;
+}
+
+.stylish-button:hover::before {
+  left: 200%;
+}
+
+.stylish-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.stylish-button:active {
+  transform: translateY(0px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}

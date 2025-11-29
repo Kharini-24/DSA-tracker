@@ -1,0 +1,22 @@
+.app-container {
+  display: flex;
+  flex-direction: column; /* stack header and DSA container vertically */
+  align-items: center;    /* center horizontally */
+  text-align: center;     /* center text inside children */
+  padding: 20px;
+  
+}
+.app-container h1{
+  color: #f44336;
+  font-family: "Arial Black", "Arial Bold", Gadget, sans-serif;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+.app-container h1:hover{
+  color: #9d2406;
+}
+.app-container h2{
+  color: #555;
+  font-style: italic;
+}
+

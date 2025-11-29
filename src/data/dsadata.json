@@ -1,0 +1,115 @@
+[
+  
+    {
+      "id": 1,
+      "topic": "Arrays",
+      "questions": [
+        {"title": "Two Sum", "difficulty": "Easy", "link": "https://leetcode.com/problems/two-sum/", "solved": false, "video": "https://www.youtube.com/watch?v=KLlXCFG5TnA", "note": "", "liked": false, "disliked": false},
+        {"title": "Maximum Subarray", "difficulty": "Medium", "link": "https://leetcode.com/problems/maximum-subarray/", "solved": false, "video": "https://www.youtube.com/watch?v=KLlXCFG5TnA", "note": "", "liked": false, "disliked": false},
+        {"title": "Product of Array Except Self", "difficulty": "Medium", "link": "https://leetcode.com/problems/product-of-array-except-self/", "solved": false, "video": "https://www.youtube.com/watch?v=bNvIQI2wAjk", "note": "", "liked": false, "disliked": false},
+        {"title": "Move Zeroes", "difficulty": "Easy", "link": "https://leetcode.com/problems/move-zeroes/", "solved": false, "video": "https://www.youtube.com/watch?v=aayNRwUN3Do", "note": "", "liked": false, "disliked": false},
+        {"title": "Best Time to Buy and Sell Stock", "difficulty": "Easy", "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/", "solved": false, "video": "https://www.youtube.com/watch?v=1pkOgXD63yU", "note": "", "liked": false, "disliked": false}
+      ]
+    },
+    {
+      "id": 2,
+      "topic": "Strings",
+      "questions": [
+        {"title": "Valid Anagram", "difficulty": "Easy", "link": "https://leetcode.com/problems/valid-anagram/", "solved": false, "video": "https://www.youtube.com/watch?v=9UtInBqnCgA", "note": "", "liked": false, "disliked": false},
+        {"title": "Longest Substring Without Repeating Characters", "difficulty": "Medium", "link": "https://leetcode.com/problems/longest-substring-without-repeating-characters/", "solved": false, "video": "https://www.youtube.com/watch?v=U2ppEzBaMck", "note": "", "liked": false, "disliked": false},
+        {"title": "Palindrome Number", "difficulty": "Easy", "link": "https://leetcode.com/problems/palindrome-number/", "solved": false, "video": "https://www.youtube.com/watch?v=yubRKwixN-U", "note": "", "liked": false, "disliked": false},
+        {"title": "String to Integer (atoi)", "difficulty": "Medium", "link": "https://leetcode.com/problems/string-to-integer-atoi/", "solved": false, "video": "https://www.youtube.com/watch?v=Xkt7r1CqdaY", "note": "", "liked": false, "disliked": false},
+        {"title": "Implement strStr()", "difficulty": "Easy", "link": "https://leetcode.com/problems/implement-strstr/", "solved": false, "video": "https://www.youtube.com/watch?v=3BBEmHHbYR0", "note": "", "liked": false, "disliked": false}
+      ]
+    },
+    {
+      "id": 3,
+      "topic": "Linked List",
+      "questions": [
+        {"title": "Reverse Linked List", "difficulty": "Medium", "link": "https://leetcode.com/problems/reverse-linked-list/", "solved": false, "video": "https://www.youtube.com/watch?v=ZCsT6bbQNAs", "note": "", "liked": false, "disliked": false},
+        {"title": "Merge Two Sorted Lists", "difficulty": "Easy", "link": "https://leetcode.com/problems/merge-two-sorted-lists/", "solved": false, "video": "https://www.youtube.com/watch?v=PQ-cmppVuwY", "note": "", "liked": false, "disliked": false},
+        {"title": "Linked List Cycle", "difficulty": "Easy", "link": "https://leetcode.com/problems/linked-list-cycle/", "solved": false, "video": "https://www.youtube.com/watch?v=ls2rIJoj0c4", "note": "", "liked": false, "disliked": false},
+        {"title": "Remove Nth Node From End", "difficulty": "Medium", "link": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/", "solved": false, "video": "https://www.youtube.com/watch?v=BPb0q5J4u-k", "note": "", "liked": false, "disliked": false},
+        {"title": "Palindrome Linked List", "difficulty": "Medium", "link": "https://leetcode.com/problems/palindrome-linked-list/", "solved": false, "video": "https://www.youtube.com/watch?v=OlTk8wM48ww", "note": "", "liked": false, "disliked": false}
+      ]
+    },
+    {
+      "id": 4,
+      "topic": "Stacks & Queues",
+      "questions": [
+        {"title": "Valid Parentheses", "difficulty": "Easy", "link": "https://leetcode.com/problems/valid-parentheses/", "solved": false, "video": "https://www.youtube.com/watch?v=8rVsG0j4Ox8", "note": "", "liked": false, "disliked": false},
+        {"title": "Min Stack", "difficulty": "Medium", "link": "https://leetcode.com/problems/min-stack/", "solved": false, "video": "https://www.youtube.com/watch?v=YA0LYrKI1CQ", "note": "", "liked": false, "disliked": false},
+        {"title": "Implement Queue using Stacks", "difficulty": "Easy", "link": "https://leetcode.com/problems/implement-queue-using-stacks/", "solved": false, "video": "https://www.youtube.com/watch?v=YA0LYrKI1CQ", "note": "", "liked": false, "disliked": false},
+        {"title": "Evaluate Reverse Polish Notation", "difficulty": "Medium", "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/", "solved": false, "video": "https://www.youtube.com/watch?v=YA0LYrKI1CQ", "note": "", "liked": false, "disliked": false},
+        {"title": "Daily Temperatures", "difficulty": "Medium", "link": "https://leetcode.com/problems/daily-temperatures/", "solved": false, "video": "https://www.youtube.com/watch?v=YA0LYrKI1CQ", "note": "", "liked": false, "disliked": false}
+      ]
+    },
+
+  
+  {
+    "id": 5,
+    "topic": "Trees",
+    "questions": [
+      {"title": "Maximum Depth of Binary Tree", "difficulty": "Easy", "link": "https://leetcode.com/problems/maximum-depth-of-binary-tree/", "solved": false, "video": "https://www.youtube.com/watch?v=OnSn2XEQ4MY", "note": "", "liked": false, "disliked": false},
+      {"title": "Validate Binary Search Tree", "difficulty": "Medium", "link": "https://leetcode.com/problems/validate-binary-search-tree/", "solved": false, "video": "https://www.youtube.com/watch?v=s6ATEkipzow", "note": "", "liked": false, "disliked": false},
+      {"title": "Invert Binary Tree", "difficulty": "Easy", "link": "https://leetcode.com/problems/invert-binary-tree/", "solved": false, "video": "https://www.youtube.com/watch?v=OnSn2XEQ4MY", "note": "", "liked": false, "disliked": false},
+      {"title": "Binary Tree Level Order Traversal", "difficulty": "Medium", "link": "https://leetcode.com/problems/binary-tree-level-order-traversal/", "solved": false, "video": "https://www.youtube.com/watch?v=6ZnyEApgFYg", "note": "", "liked": false, "disliked": false},
+      {"title": "Lowest Common Ancestor of BST", "difficulty": "Medium", "link": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/", "solved": false, "video": "https://www.youtube.com/watch?v=gs2LMfuOR9k", "note": "", "liked": false, "disliked": false}
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Graphs",
+    "questions": [
+      {"title": "Number of Islands", "difficulty": "Medium", "link": "https://leetcode.com/problems/number-of-islands/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Clone Graph", "difficulty": "Medium", "link": "https://leetcode.com/problems/clone-graph/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Course Schedule", "difficulty": "Medium", "link": "https://leetcode.com/problems/course-schedule/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Graph Valid Tree", "difficulty": "Medium", "link": "https://leetcode.com/problems/graph-valid-tree/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Number of Connected Components in Undirected Graph", "difficulty": "Medium", "link": "https://leetcode.com/problems/number-of-connected-components-in-undirected-graph/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false}
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Dynamic Programming",
+    "questions": [
+      {"title": "Climbing Stairs", "difficulty": "Easy", "link": "https://leetcode.com/problems/climbing-stairs/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "House Robber", "difficulty": "Medium", "link": "https://leetcode.com/problems/house-robber/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Longest Increasing Subsequence", "difficulty": "Medium", "link": "https://leetcode.com/problems/longest-increasing-subsequence/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Coin Change", "difficulty": "Medium", "link": "https://leetcode.com/problems/coin-change/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Word Break", "difficulty": "Medium", "link": "https://leetcode.com/problems/word-break/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false}
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Backtracking",
+    "questions": [
+      {"title": "Letter Combinations of a Phone Number", "difficulty": "Medium", "link": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Generate Parentheses", "difficulty": "Medium", "link": "https://leetcode.com/problems/generate-parentheses/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Permutations", "difficulty": "Medium", "link": "https://leetcode.com/problems/permutations/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Combination Sum", "difficulty": "Medium", "link": "https://leetcode.com/problems/combination-sum/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Sudoku Solver", "difficulty": "Hard", "link": "https://leetcode.com/problems/sudoku-solver/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false}
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Heap / Priority Queue",
+    "questions": [
+      {"title": "Kth Largest Element in an Array", "difficulty": "Medium", "link": "https://leetcode.com/problems/kth-largest-element-in-an-array/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Merge K Sorted Lists", "difficulty": "Hard", "link": "https://leetcode.com/problems/merge-k-sorted-lists/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Top K Frequent Elements", "difficulty": "Medium", "link": "https://leetcode.com/problems/top-k-frequent-elements/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Heap Sort", "difficulty": "Medium", "link": "https://www.geeksforgeeks.org/heap-sort/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Sliding Window Maximum", "difficulty": "Hard", "link": "https://leetcode.com/problems/sliding-window-maximum/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false}
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Greedy",
+    "questions": [
+      {"title": "Jump Game", "difficulty": "Medium", "link": "https://leetcode.com/problems/jump-game/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Gas Station", "difficulty": "Medium", "link": "https://leetcode.com/problems/gas-station/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Non-overlapping Intervals", "difficulty": "Medium", "link": "https://leetcode.com/problems/non-overlapping-intervals/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Task Scheduler", "difficulty": "Medium", "link": "https://leetcode.com/problems/task-scheduler/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false},
+      {"title": "Assign Cookies", "difficulty": "Easy", "link": "https://leetcode.com/problems/assign-cookies/", "solved": false, "video": "", "note": "", "liked": false, "disliked": false}
+    ]
+  }
+]

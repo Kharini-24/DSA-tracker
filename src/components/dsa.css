@@ -1,0 +1,244 @@
+
+
+  
+  .topic {
+    margin-bottom: 30px;
+  }
+  .topic h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  
+  .question-list {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  .question-item {
+    margin: 8px 0;
+    font-size: 18px;
+  }
+  
+  .question-item.solved {
+    color: green;
+    
+  }
+  
+  .diff {
+    color: rgb(133, 83, 83);
+    margin-left: 5px;
+    padding: 2px 6px;
+  border-radius: 4px;
+  transition: transform 0.2s, background-color 0.2s;
+  cursor: default;
+  }
+  .diff:hover{
+    background-color: rgba(0, 0, 0, 0.05); /* light gray */
+  transform: scale(1.1);
+
+  }
+ 
+  
+  
+  
+/* Parent container */
+.search-bar {
+  width: 500px;                 /* Width of the search bar */
+  padding: 15px 15px;           /* Inner spacing */
+  border: 2px solid #ccc;       /* Light gray border */
+  border-radius: 30px;           /* Fully rounded edges */
+  outline: none;                /* Remove default outline */
+  font-size: 14px;              /* Text size */
+  transition: all 0.3s ease;    /* Smooth hover/focus effects */
+  box-sizing: content-box;     
+}
+
+/* Input inside .search-bar */
+.search-bar input {
+  width: 250px;
+  padding: 10px;
+  
+  border: 2px solid #ccc;
+  border-radius: 25px 0 0 25px; /* rounded left side */
+  outline: none;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+}
+
+/* Input focus */
+.search-bar input:focus {
+  border-color: #6aff00;
+}
+
+/* Button inside .search-bar */
+.search-bar button {
+  padding: 10px 15px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 0 25px 25px 0; /* rounded right side */
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-bar:hover {
+  border-color: #007bff;        /* Blue border on focus */
+  box-shadow: 0 0 5px rgba(0,123,255,0.5); /* Soft glow */
+}
+.youtube-link {
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.youtube-icon {
+  width: 40px;
+  height: auto;
+  vertical-align: middle;
+  transition: transform 0.2s, box-shadow 0.2s;
+
+}
+.youtube-icon:hover{
+  transform: scale(1.2);       /* slightly bigger */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);  /* subtle shadow */
+  cursor: pointer;
+}
+.topic-card {
+  background-color: rgb(244, 234, 234);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  border: 2px solid black;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.topic-card h2 {
+  font-size: 1.6rem;
+  text-align: center;
+  margin-bottom: 10px;
+  color: rgb(117, 11, 170);
+}
+
+
+.topic-card p {
+  text-align: center;
+  font-weight: 500;
+  color: rgb(85, 85, 85);
+}
+
+.question-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.question-item {
+  margin-bottom: 10px;
+  width: 100%;       /* Take full container width */
+  max-width: 800px
+}
+
+.question-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f4f7f5;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: background 0.2s ease-in-out;
+  
+}
+
+.question-card:hover {
+  background: #c8cdd3;
+}
+
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  
+}
+
+.question-card a {
+  text-decoration: none;
+  color: #0077cc;
+  font-weight: 500;
+}
+
+.question-card a:hover {
+  text-decoration: underline;
+}
+
+.solved a {
+  color: green;
+}
+/* Difficulty outline */
+.question-item.easy .question-card {
+  border: 2px solid #4caf50; /* Green */
+}
+
+.question-item.medium .question-card {
+  border: 2px solid #ff9800; /* Orange */
+}
+
+.question-item.hard .question-card {
+  border: 2px solid #f44336; /* Red */
+}
+.ckecker{
+  width: 18px;
+  height: 18px;
+  border: 2px solid #888;
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+}
+.like-dislike-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon {
+  font-size: 30px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  color: grey; /* ⬅️ Outline always grey */
+}
+.icon:hover{
+  transform: scale(1.2);       /* slightly bigger */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);  /* subtle shadow */
+  cursor: pointer;
+}
+
+.liked {
+  color: green; /* filled green when liked */
+}
+
+.disliked {
+  color: rgb(173, 16, 16); /* filled red when disliked */
+}
+
+.note-box {
+  width: 100%;
+  min-height: 60px;
+  margin-top: 5px;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: vertical;
+}
+.note-box:focus {
+  outline: none;
+  border-color: #888;
+}
+.note-box:hover{
+transform: scale(1.2);       /* slightly bigger */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);  /* subtle shadow */
+  cursor: pointer;
+}
+
+
+
+
